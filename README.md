@@ -145,17 +145,6 @@ LandingPage/screenshots/PageSpeed-Mobile.png
 
 ---
 
-# Submission Checklist
-
-- ✅ Task 1 – GTM Event Schema
-- ✅ Task 2 – Responsive Landing Page
-- ✅ GTM dataLayer Push Demonstration
-- ✅ Lighthouse Performance Screenshot
-- ✅ Task 3 – Integration Design
-- ✅ GitHub Repository
-
----
-
 ## Candidate
 
 **Faiz Khan**
