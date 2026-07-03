@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OrthoNow | Book Consultation</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:#f5f8fb;
+color:#333;
+line-height:1.6;
+}
+
+.container{
+max-width:500px;
+margin:40px auto;
+background:#fff;
+padding:30px;
+border-radius:12px;
+box-shadow:0 8px 25px rgba(0,0,0,.1);
+}
+
+h1{
+text-align:center;
+color:#0066cc;
+margin-bottom:10px;
+}
+
+h2{
+text-align:center;
+font-size:22px;
+margin-bottom:10px;
+}
+
+.subtitle{
+text-align:center;
+color:#666;
+margin-bottom:25px;
+}
+
+.trust{
+background:#eef7ff;
+padding:15px;
+border-radius:8px;
+margin-bottom:25px;
+}
+
+.trust p{
+margin:8px 0;
+font-size:15px;
+}
+
+label{
+display:block;
+margin-bottom:6px;
+font-weight:bold;
+}
+
+input{
+width:100%;
+padding:12px;
+margin-bottom:20px;
+border:1px solid #ccc;
+border-radius:6px;
+font-size:16px;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#0077cc;
+color:white;
+font-size:18px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#005fa3;
+}
+
+.footer{
+text-align:center;
+font-size:13px;
+margin-top:20px;
+color:#777;
+}
+
+@media(max-width:600px){
+
+.container{
+width:95%;
+padding:20px;
+margin:20px auto;
+}
+
+h1{
+font-size:28px;
+}
+
+h2{
+font-size:20px;
+}
+
+button{
+font-size:16px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🏥 OrthoNow</h1>
+
+<h2>Expert Orthopaedic Consultation for Knee & Back Pain</h2>
+
+<p class="subtitle">
+Book your consultation with experienced orthopaedic specialists across Bengaluru.
+</p>
+
+<div class="trust">
+
+<p>⭐⭐⭐⭐⭐ Rated 4.8/5 by Patients</p>
+
+<p>✅ 9 Clinics Across Bengaluru, Hyderabad & Chennai</p>
+
+<p>👨‍⚕️ 50+ Experienced Orthopaedic Specialists</p>
+
+<p>🏥 Trusted by 20,000+ Happy Patients</p>
+
+</div>
+
+<form id="consultationForm">
+
+<label>Full Name</label>
+
+<input
+type="text"
+id="name"
+placeholder="Enter your name"
+required>
+
+<label>Phone Number</label>
+
+<input
+type="tel"
+id="phone"
+placeholder="Enter your phone number"
+required>
+
+<button type="submit">
+📅 Book My Consultation
+</button>
+
+</form>
+
+<div class="footer">
+
+© 2026 OrthoNow Healthcare
+
+</div>
+
+</div>
+
+<script>
+
+const form=document.getElementById("consultationForm");
+
+form.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+window.dataLayer=window.dataLayer||[];
+
+window.dataLayer.push({
+
+event:"consultation_form_submitted",
+
+patient_name:document.getElementById("name").value,
+
+phone_number:document.getElementById("phone").value,
+
+page_name:"Consultation Landing Page"
+
+});
+
+console.log("GTM Event Fired");
+
+console.log(window.dataLayer);
+
+form.innerHTML=`
+
+<h2 style="color:green;text-align:center;">
+✅ Thank You!
+</h2>
+
+<p style="text-align:center;">
+Your consultation request has been received.
+<br><br>
+Our team will contact you shortly.
+</p>
+
+`;
+
+});
+
+</script>
+
+</body>
+</html>
